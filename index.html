@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102a43">
+    <meta name="description" content="JanSetu Citizen Services — a fictional citizen service portal prototype.">
+    <title>JanSetu | Citizen Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="utility-bar">
+        <div class="container utility-inner">
+            <p><span class="utility-dot" aria-hidden="true"></span> A fictional citizen service portal prototype</p>
+            <label class="language-picker" for="languageSelect">Language
+                <select id="languageSelect" aria-label="Select language">
+                    <option value="en">English</option>
+                    <option value="hi" disabled>हिन्दी (coming soon)</option>
+                </select>
+            </label>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container brand-row">
+            <a class="brand" href="#home" aria-label="JanSetu Citizen Services home">
+                <span class="emblem" aria-hidden="true">
+                    <span class="emblem-ring"><span>JS</span></span>
+                </span>
+                <span class="brand-copy">
+                    <span class="brand-name">JanSetu</span>
+                    <span class="brand-subtitle">CITIZEN SERVICES</span>
+                </span>
+            </a>
+            <div class="brand-tagline">Digital Services for Every Citizen</div>
+            <div class="header-actions">
+                <a class="button button-outline button-small" id="headerLoginLink" href="#login">Login</a>
+                <a class="button button-primary button-small" id="headerRegisterLink" href="#register">Register <span aria-hidden="true">→</span></a>
+                <div class="profile-control" id="profileControl" hidden>
+                    <button class="profile-toggle" id="profileMenuToggle" type="button" aria-label="Open account menu" aria-expanded="false" aria-controls="profileMenu">
+                        <span class="profile-avatar" id="profileAvatar" aria-hidden="true">C</span>
+                        <span class="profile-chevron" aria-hidden="true">⌄</span>
+                    </button>
+                    <div class="profile-menu" id="profileMenu" hidden>
+                        <div class="profile-menu-person">
+                            <span class="profile-avatar profile-avatar-large" id="profileMenuAvatar" aria-hidden="true">C</span>
+                            <span class="profile-menu-identity"><strong id="profileMenuName">Citizen</strong><small id="profileMenuEmail"></small></span>
+                        </div>
+                        <a class="profile-menu-link" id="profileDashboardLink" href="#dashboard"><span id="profileDashboardLabel">My dashboard</span><span aria-hidden="true">→</span></a>
+                        <button class="profile-menu-logout" id="profileLogoutButton" type="button">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav" aria-label="Main navigation">
+            <div class="container nav-inner">
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primaryLinks">
+                    <span aria-hidden="true">☰</span> Menu
+                </button>
+                <div class="nav-links" id="primaryLinks">
+                    <a class="active" href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Services</a>
+                    <a href="#apply">Apply Online</a>
+                    <a href="#track">Track Application</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+                <a class="nav-help" href="#contact"><span aria-hidden="true">?</span> Help &amp; Support</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home">
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <div class="eyebrow"><span aria-hidden="true">✦</span> SIMPLE. SECURE. ACCESSIBLE.</div>
+                    <h1>Public services,<br><em>closer to you.</em></h1>
+                    <p class="hero-intro">Find the services you need, get application guidance and stay informed — all in one convenient place.</p>
+                    <form class="service-search" id="serviceSearch" role="search">
+                        <label class="visually-hidden" for="serviceQuery">Search citizen services</label>
+                        <span class="search-icon" aria-hidden="true">⌕</span>
+                        <input id="serviceQuery" type="search" placeholder="What service are you looking for?" autocomplete="off">
+                        <button class="button button-primary" type="submit">Search <span aria-hidden="true">→</span></button>
+                    </form>
+                    <p class="search-hint">Popular: <a href="#services">Birth certificate</a><span>·</span><a href="#services">Income certificate</a><span>·</span><a href="#track">Track an application</a></p>
+                </div>
+                <aside class="hero-card" aria-label="Portal highlights">
+                    <div class="hero-card-top"><span class="hero-card-icon" aria-hidden="true">✳</span><span class="live-label"><span></span> PORTAL INFORMATION</span></div>
+                    <h2>Services made<br>more accessible.</h2>
+                    <p>Explore common citizen services and get clear guidance for your next step.</p>
+                    <a class="text-link" href="#services">Explore services <span aria-hidden="true">→</span></a>
+                    <div class="hero-card-art" aria-hidden="true">
+                        <span class="art-sun"></span><span class="art-line art-line-one"></span><span class="art-line art-line-two"></span>
+                        <span class="art-building"><i></i><i></i><i></i><b></b></span>
+                    </div>
+                    <span class="hero-card-foot">A demo experience by JanSetu</span>
+                </aside>
+            </div>
+        </section>
+
+        <section class="quick-strip" aria-label="Quick links">
+            <div class="container quick-links">
+                <a href="#apply"><span class="quick-icon" aria-hidden="true">＋</span><span><strong>Apply for a service</strong><small>Start a new application</small></span><b aria-hidden="true">→</b></a>
+                <a href="#track"><span class="quick-icon quick-icon-blue" aria-hidden="true">⌕</span><span><strong>Track your application</strong><small>Check an application status</small></span><b aria-hidden="true">→</b></a>
+                <a href="#dashboard"><span class="quick-icon quick-icon-green" aria-hidden="true">▤</span><span><strong>Citizen dashboard</strong><small>View your citizen workspace</small></span><b aria-hidden="true">→</b></a>
+            </div>
+        </section>
+
+        <div class="container content-area">
+            <section class="section-block" id="services">
+                <div class="section-heading">
+                    <div><p class="eyebrow eyebrow-dark">SERVICES AT YOUR FINGERTIPS</p><h2>How can we help you?</h2><p class="section-lead">Browse frequently used services or search for what you need.</p></div>
+                    <a class="text-link" href="#services">View all services <span aria-hidden="true">→</span></a>
+                </div>
+                <p id="searchResults" class="search-results" aria-live="polite"></p>
+                <div class="service-grid" id="serviceGrid">
+                    <a class="service-card" href="#apply" data-service="birth-certificate">
+                        <span class="service-icon icon-peach" aria-hidden="true">♧</span><span class="service-arrow" aria-hidden="true">↗</span>
+                        <h3>Birth Certificate</h3><p>Register a birth or request a certificate copy.</p><span class="card-action">Explore service <b aria-hidden="true">→</b></span>
+                    </a>
+                    <a class="service-card" href="#apply" data-service="death-certificate">
+                        <span class="service-icon icon-lilac" aria-hidden="true">✧</span><span class="service-arrow" aria-hidden="true">↗</span>
+                        <h3>Death Certificate</h3><p>Apply for registration or a certified record.</p><span class="card-action">Explore service <b aria-hidden="true">→</b></span>
+                    </a>
+                    <a class="service-card" href="#apply" data-service="income-certificate">
+                        <span class="service-icon icon-mint" aria-hidden="true">₹</span><span class="service-arrow" aria-hidden="true">↗</span>
+                        <h3>Income Certificate</h3><p>Request proof of income for official purposes.</p><span class="card-action">Explore service <b aria-hidden="true">→</b></span>
+                    </a>
+                    <a class="service-card" href="#apply" data-service="caste-certificate">
+                        <span class="service-icon icon-sky" aria-hidden="true">▧</span><span class="service-arrow" aria-hidden="true">↗</span>
+                        <h3>Caste Certificate</h3><p>Find guidance on eligibility and application.</p><span class="card-action">Explore service <b aria-hidden="true">→</b></span>
+                    </a>
+                    <a class="service-card" href="#apply" data-service="residence-certificate">
+                        <span class="service-icon icon-cream" aria-hidden="true">⌂</span><span class="service-arrow" aria-hidden="true">↗</span>
+                        <h3>Residence Certificate</h3><p>Apply for proof of residence or domicile.</p><span class="card-action">Explore service <b aria-hidden="true">→</b></span>
+                    </a>
+                    <a class="service-card" href="#apply" data-service="pension-services">
+                        <span class="service-icon icon-lilac" aria-hidden="true">♡</span><span class="service-arrow" aria-hidden="true">↗</span>
+                        <h3>Pension Services</h3><p>Explore pension application and support services.</p><span class="card-action">Explore service <b aria-hidden="true">→</b></span>
+                    </a>
+                    <a class="service-card" href="#track" data-service="application tracking track status">
+                        <span class="service-icon icon-mint" aria-hidden="true">◷</span><span class="service-arrow" aria-hidden="true">↗</span>
+                        <h3>Application Tracking</h3><p>Check progress using your application reference.</p><span class="card-action">Track application <b aria-hidden="true">→</b></span>
+                    </a>
+                </div>
+                <div class="no-results" id="noResults" hidden>No matching services found. Try a different search term.</div>
+            </section>
+
+            <section class="application-area" id="apply" aria-labelledby="applicationTitle">
+                <div class="application-intro">
+                    <p class="eyebrow eyebrow-dark">APPLY ONLINE</p>
+                    <h2 id="applicationTitle">Start a service application</h2>
+                    <p>Choose a service to see its form. Sign in as a citizen before submitting.</p>
+                </div>
+                <div class="application-form-panel">
+                    <div class="application-auth-prompt" id="applicationAuthPrompt">
+                        <p id="applicationAuthMessage">Please sign in as a citizen to apply for a service.</p>
+                        <a class="button button-primary button-small" id="applicationLoginLink" href="#login">Citizen login <span aria-hidden="true">→</span></a>
+                    </div>
+                    <form id="applicationForm" hidden>
+                        <label for="applicationService">Service</label>
+                        <select id="applicationService" name="service" required>
+                            <option value="">Choose a service</option>
+                        </select>
+                        <div class="service-specific-fields" id="serviceSpecificFields"></div>
+                        <p class="application-hint">Fictional college-project demo only. Use invented test details; do not enter real personal information. This does not submit an official application. Document upload is not available.</p>
+                        <button class="button button-primary" type="submit">Submit application <span aria-hidden="true">→</span></button>
+                        <p class="form-message" id="applicationMessage" aria-live="polite"></p>
+                    </form>
+                </div>
+            </section>
+
+            <section class="updates-layout" aria-label="Announcements and updates">
+                <div class="updates-panel" id="announcements">
+                    <div class="panel-heading"><div><p class="eyebrow eyebrow-dark">STAY INFORMED</p><h2>Important announcements</h2></div><a href="#contact" aria-label="View all announcements">View all →</a></div>
+                    <a class="announcement" href="#services"><span class="announcement-date"><b>18</b><small>NOV</small></span><span><span class="tag tag-blue">SERVICE NOTICE</span><strong>Check the required documents before starting an application</strong><small>Review the service information for a smoother application process.</small></span><b class="announcement-arrow" aria-hidden="true">↗</b></a>
+                    <a class="announcement" href="#contact"><span class="announcement-date"><b>12</b><small>NOV</small></span><span><span class="tag tag-green">CITIZEN HELP</span><strong>Need assistance? Our support information is here for you</strong><small>Find contact details and guidance for using this portal.</small></span><b class="announcement-arrow" aria-hidden="true">↗</b></a>
+                    <p class="content-note">Illustrative announcements for this prototype.</p>
+                </div>
+                <aside class="latest-panel" id="latest">
+                    <p class="eyebrow eyebrow-dark">WHAT'S NEW</p><h2>Latest updates</h2>
+                    <div class="update-item"><span class="update-mark" aria-hidden="true">↗</span><span><small>PORTAL GUIDE</small><strong>How to get started with online services</strong><a href="#about">Read the guide →</a></span></div>
+                    <div class="update-item"><span class="update-mark update-mark-orange" aria-hidden="true">✓</span><span><small>APPLICATION TIPS</small><strong>Keep your application reference number handy</strong><a href="#track">Track an application →</a></span></div>
+                    <p class="content-note">Updates shown are sample content.</p>
+                </aside>
+            </section>
+
+            <section class="trust-banner" id="about">
+                <div class="trust-mark" aria-hidden="true">◎</div><div><p class="eyebrow">DESIGNED AROUND YOUR NEEDS</p><h2>A clearer way to access citizen services.</h2><p>JanSetu is a fictional portal concept focused on simple, secure and accessible digital services.</p></div><a class="button button-light" href="#services">Explore services <span aria-hidden="true">→</span></a>
+            </section>
+
+            <section class="workspace-grid" id="workspaceGrid">
+                <section class="workspace-card" id="dashboard">
+                    <div class="workspace-heading"><span class="workspace-icon" aria-hidden="true">▤</span><span class="tag tag-neutral" id="dashboardRoleTag">CITIZEN WORKSPACE</span></div>
+                    <h2 id="dashboardTitle">Your citizen dashboard</h2><p id="dashboardMessage" aria-live="polite">Sign in to view your profile. Application and notification services are not connected yet.</p>
+                    <div class="dashboard-preview">
+                        <div><span>PROFILE</span><strong id="dashboardName">Signed out</strong></div><div><span>APPLICATIONS</span><strong id="dashboardApplicationCount">Sign in to view</strong></div><div><span>NOTIFICATIONS</span><strong>—</strong></div>
+                    </div>
+                    <a class="text-link" href="#login">Login to your account <span aria-hidden="true">→</span></a>
+                    <button class="button button-outline button-small dashboard-logout" id="logoutButton" type="button" hidden>Logout</button>
+                    <div class="citizen-applications">
+                        <h3>Your submitted applications</h3>
+                        <p id="citizenApplicationsMessage" aria-live="polite">Sign in to view your applications.</p>
+                        <div class="application-list" id="citizenApplicationsList"></div>
+                    </div>
+                </section>
+                <section class="workspace-card soc-card" id="socDashboard" hidden>
+                    <div class="workspace-heading"><span class="workspace-icon workspace-icon-dark" aria-hidden="true">⌘</span><span class="tag tag-sample">ADMIN OFFICER · SAMPLE DATA · NOT LIVE</span></div>
+                    <h2>Security operations overview</h2><p class="soc-description">Illustrative sample values for layout only — not live security telemetry. Wazuh is not connected.</p>
+                    <div class="soc-status"><span class="status-pulse" aria-hidden="true"></span><strong>Awaiting Wazuh connection</strong><span>Detection status</span></div>
+                    <div class="soc-metrics">
+                        <div><span>Total alerts</span><strong>128</strong></div><div><span>Critical alerts</span><strong>04</strong></div>
+                        <div><span>Failed logins</span><strong>17</strong></div><div><span>Suspicious IPs</span><strong>06</strong></div>
+                    </div>
+                    <div class="soc-events"><strong>Recent security events</strong><span>SAMPLE EVENTS · NOT LIVE</span></div>
+                    <div class="soc-event-row"><span class="event-severity"></span><span>Repeated sign-in failures</span><code>192.0.2.15</code></div>
+                    <div class="soc-event-row"><span class="event-severity event-severity-high"></span><span>Unusual access pattern</span><code>198.51.100.24</code></div>
+                </section>
+                <section class="workspace-card application-admin-card" id="adminApplications" hidden>
+                    <div class="workspace-heading"><span class="workspace-icon" aria-hidden="true">▤</span><span class="tag tag-neutral">APPLICATION REVIEW</span></div>
+                    <h2>All citizen applications</h2>
+                    <p>Review submitted requests and update their status. Application records are stored in MongoDB.</p>
+                    <p class="form-message" id="adminApplicationsMessage" aria-live="polite">Loading applications…</p>
+                    <div class="admin-application-list" id="adminApplicationList"></div>
+                </section>
+            </section>
+
+            <section class="auth-area" id="account">
+                <div class="auth-intro"><p class="eyebrow eyebrow-dark">GET STARTED ONLINE</p><h2>Access your services</h2><p>Register or sign in using this project's local demonstration backend.</p><div class="auth-assurance"><span aria-hidden="true">⌑</span><span>Registration details are stored in the project's MongoDB database. Use test details only; never enter real personal information.</span></div></div>
+                <div class="auth-forms">
+                    <section class="form-card" id="register" aria-labelledby="registerTitle">
+                        <h3 id="registerTitle">Create an account</h3><p>Register to explore the citizen service experience.</p>
+                        <form id="registrationForm" method="post" action="/api/register">
+                            <label for="fullname">Full name</label><input type="text" id="fullname" name="fullname" placeholder="Enter your full name" autocomplete="name" minlength="2" required>
+                            <label for="email">Email address</label><input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+                            <label for="phone">Mobile number</label><input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" title="Enter a 10-digit mobile number" required>
+                            <label for="password">Create password</label><div class="password-wrap"><input type="password" id="password" name="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" data-password-toggle="password" aria-label="Show password" aria-pressed="false">Show</button></div>
+                            <button class="button button-primary form-submit" type="submit">Register <span aria-hidden="true">→</span></button>
+                            <p id="registrationMessage" class="form-message" aria-live="polite"></p>
+                        </form>
+                    </section>
+                    <section class="form-card" id="login" aria-labelledby="loginTitle">
+                        <h3 id="loginTitle">Citizen sign in</h3><p>Sign in to access your citizen workspace.</p>
+                        <form id="loginForm" method="post" action="">
+                            <label for="loginEmail">Email address</label><input type="email" id="loginEmail" name="email" placeholder="name@example.com" autocomplete="username" required>
+                            <label for="loginPassword">Password</label><div class="password-wrap"><input type="password" id="loginPassword" name="password" placeholder="Enter your password" autocomplete="current-password" required><button class="password-toggle" type="button" data-password-toggle="loginPassword" aria-label="Show password" aria-pressed="false">Show</button></div>
+                            <button class="button button-primary form-submit" type="submit" disabled>Login <span aria-hidden="true">→</span></button>
+                            <p id="loginMessage" class="form-message" aria-live="polite"></p>
+                        </form>
+                        <button class="auth-switch-link" id="showAdminLogin" type="button" aria-controls="adminLogin">Admin Officer? Sign in here</button>
+                    </section>
+                    <section class="form-card" id="adminLogin" aria-labelledby="adminLoginTitle" hidden>
+                        <h3 id="adminLoginTitle">Admin Officer sign in</h3><p>Restricted access for the configured portal administrator.</p>
+                        <form id="adminLoginForm" method="post" action="">
+                            <label for="adminLoginEmail">Admin email address</label><input type="email" id="adminLoginEmail" name="email" placeholder="admin@example.com" autocomplete="username" required>
+                            <label for="adminLoginPassword">Password</label><div class="password-wrap"><input type="password" id="adminLoginPassword" name="password" placeholder="Enter admin password" autocomplete="current-password" required><button class="password-toggle" type="button" data-password-toggle="adminLoginPassword" aria-label="Show password" aria-pressed="false">Show</button></div>
+                            <button class="button button-primary form-submit" type="submit" disabled>Admin Login <span aria-hidden="true">→</span></button>
+                            <p id="adminLoginMessage" class="form-message" aria-live="polite"></p>
+                        </form>
+                        <button class="auth-switch-link" id="showCitizenLogin" type="button" aria-controls="login">Return to Citizen login</button>
+                    </section>
+                </div>
+            </section>
+
+            <section class="track-panel" id="track">
+                <div><p class="eyebrow eyebrow-dark">APPLICATION STATUS</p><h2>Track an application</h2><p>Sign in and use your application reference to check the latest status.</p></div>
+                <form id="trackingForm" method="post" action=""><label class="visually-hidden" for="applicationRef">Application reference number</label><input id="applicationRef" name="reference" type="text" placeholder="For example, JS-ABC123" required><button class="button button-primary" type="submit">Track status <span aria-hidden="true">→</span></button><div id="trackingMessage" class="form-message" aria-live="polite"></div></form>
+            </section>
+
+            <section class="contact-panel" id="contact"><div><p class="eyebrow eyebrow-dark">WE'RE HERE TO HELP</p><h2>Need assistance?</h2><p>Fictional portal contact email; this is not an official government address.</p></div><a class="contact-email-display" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jansetu%40gmail.com" target="_blank" rel="noopener noreferrer">jansetu@gmail.com</a></section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand"><span class="emblem emblem-footer" aria-hidden="true"><span class="emblem-ring"><span>JS</span></span></span><span><strong>JanSetu</strong><small>Digital Services for Every Citizen</small></span></div>
+            <p>Fictional citizen service portal prototype. Not an official government website.</p>
+            <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+        </div>
+        <div class="footer-bottom"><div class="container"><span>© 2026 JanSetu prototype</span><span>Built for a safer, more accessible digital experience.</span></div></div>
+    </footer>
+
+    <script src="service-catalog.js?v=2"></script>
+    <script src="script.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "jansetu-citizen-services",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Citizen service prototype with MongoDB registration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "admin:hash": "node hash-admin-password.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^8.1.0",
+    "mongodb": "^7.9.1"
+  }
+}
